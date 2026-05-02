@@ -12,7 +12,10 @@ class Journal extends Model
         'user_id',
         'teks_curhat',
         'hasil_mood',
-        'tanggal'
+        'prediction',
+        'input_data',
+        'tanggal',
+        'status',
     ];
 
     protected $casts = [
